@@ -1,1 +1,1 @@
-This links to Home
+This links to [[Home|Home]]
